@@ -63,3 +63,8 @@ def start_calculator():
         final_calculation_result = execute_calculation(user_selection, first_number, second_number)
 
         if final_calculation_result is not None:
+            print("\n  " + "━" * 46)
+            print(f"  ▸ SYSTEM RESULT: {final_calculation_result:g}")
+            print("  " + "━" * 46)
+            
+              
