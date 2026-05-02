@@ -42,3 +42,10 @@ def execute_calculation(operation_choice, first_value, second_value):
     except ZeroDivisionError:
         print("\n [!] MATH ERROR: Division by zero is underfined.")
         return None
+
+def start_calculator():
+    while True:
+        clear_terminal()
+        show_interface_header()
+        show_operation_menu()
+        
