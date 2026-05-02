@@ -16,3 +16,12 @@ def show_operation_menu():
     print("  ◈  3. MULTIPLICATION")
     print("  ◈  4. DIVISION")
     print("  " + "━" * 46)
+
+def fetch_numeric_inputs():
+    try:
+        first_operand = float(input("  ▸ INPUT FIRST VALUE  : "))
+        second_operand = float(input("  ▸ INPUT SECOND VALUE : "))
+        return first_operand, second_operand
+    except ValueError:
+        print("\n  [!] ERROR: Invalid signal. Numeric values only.")
+        return None, None
