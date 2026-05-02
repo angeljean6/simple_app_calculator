@@ -48,4 +48,5 @@ def start_calculator():
         clear_terminal()
         show_interface_header()
         show_operation_menu()
-        
+
+        user_selection = input("  ▸ SELECT MODE (1-4): ")
