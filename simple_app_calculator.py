@@ -66,5 +66,11 @@ def start_calculator():
             print("\n  " + "━" * 46)
             print(f"  ▸ SYSTEM RESULT: {final_calculation_result:g}")
             print("  " + "━" * 46)
-            
-              
+
+        continue_session = input("\n  ▸ INITIALIZE NEW SESSION? (y/n): ").lower()
+        if continue_session not in ['y', 'yes']:
+            print("\n  Grabe lopet. Thank you napaka angas mo. hihihi")
+            break
+
+if __name__ == "__main__":
+    start_calculator()
