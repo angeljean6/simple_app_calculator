@@ -25,3 +25,15 @@ def fetch_numeric_inputs():
     except ValueError:
         print("\n  [!] ERROR: Invalid signal. Numeric values only.")
         return None, None
+
+def execute_calculation(operation_choice, first_value, second_value):
+    try:
+        if operation_choice == '1':
+            return first_value + second_value
+        elif operation_choice == '2':
+            return first_value - second_value
+        elif operation_choice == '3':
+            return first_value * second_value
+        elif operation_choice == '4':
+            if second_value == 0:
+        
