@@ -50,3 +50,16 @@ def start_calculator():
         show_operation_menu()
 
         user_selection = input("  ▸ SELECT MODE (1-4): ")
+        if user_selection not in ['1', '2', '3', '4']:
+            print("\n  [!] ERROR: Unauthorized mode selection.")
+            input("  Press ENTER to recalibrate...")
+            continue
+
+        first_number, second_number = fetch_numeric_inputs()
+        if first_number is None:
+            input("  Press ENTER to try again...")
+            continue
+
+        final_calculation_result = execute_calculation(user_selection, first_number, second_number)
+
+        if final_calculation_result is not None:
