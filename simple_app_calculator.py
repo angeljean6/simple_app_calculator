@@ -73,4 +73,4 @@ def start_calculator():
             break
 
 if __name__ == "__main__":
-     start_calculator()
+    start_calculator()
