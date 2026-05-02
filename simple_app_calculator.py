@@ -36,4 +36,9 @@ def execute_calculation(operation_choice, first_value, second_value):
             return first_value * second_value
         elif operation_choice == '4':
             if second_value == 0:
-        
+                raise ZeroDivisionError
+            return first_value / second_value
+        return None
+    except ZeroDivisionError:
+        print("\n [!] MATH ERROR: Division by zero is underfined.")
+        return None
